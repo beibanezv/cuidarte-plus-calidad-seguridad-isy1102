@@ -1,0 +1,24 @@
+============================= test session starts =============================
+platform win32 -- Python 3.14.2, pytest-9.2.0, pluggy-1.7.0 -- C:\Users\ibane\AppData\Local\Programs\Python\Python314\python.exe
+cachedir: .pytest_cache
+rootdir: C:\Users\ibane\Desktop\Seg. y Calidad\cuidarte-plus-calidad-seguridad-isy1102
+collecting ... collected 15 items
+
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_login_admin_ok PASSED [  6%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_login_password_incorrecta_401 PASSED [ 13%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_login_usuario_inexistente_401 PASSED [ 20%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_sin_token_401 PASSED [ 26%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_rol_paciente_403 PASSED [ 33%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_rut_formato_invalido_400 PASSED [ 40%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_nombre_muy_corto_400 PASSED [ 46%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_fecha_nacimiento_futura_400 PASSED [ 53%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_email_mayor_a_255_400 PASSED [ 60%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_crear_paciente_rut_duplicado_400 PASSED [ 66%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_listar_pacientes_sin_token_401 PASSED [ 73%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_listar_pacientes_rol_medico_200 PASSED [ 80%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_paciente_no_puede_ver_ficha_ajena_403 PASSED [ 86%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_paciente_puede_ver_ficha_propia_200 PASSED [ 93%]
+Curso/Evaluacion 3/Entregables/automatizacion/tests/test_cuidarte_api.py::test_buscar_rut_sin_token_devuelve_datos_personales_200 PASSED [100%]
+
+- generated xml file: C:\Users\ibane\Desktop\Seg. y Calidad\cuidarte-plus-calidad-seguridad-isy1102\Curso\Evaluacion 3\Entregables\evidencias\resultados_automatizacion.xml -
+============================= 15 passed in 11.40s =============================
